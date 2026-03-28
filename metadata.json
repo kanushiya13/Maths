@@ -1,0 +1,5 @@
+{
+  "name": "Area & Volume Visualizer",
+  "description": "An interactive educational web app for students in grades 6-10 to visualize and practice geometry concepts including area, perimeter, surface area, and volume.",
+  "requestFramePermissions": []
+}
